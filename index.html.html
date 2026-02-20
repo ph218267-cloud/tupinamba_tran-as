@@ -1,0 +1,105 @@
+
+
+HTML
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tubinambá - Afro Hair & Style</title>
+    <style>
+        :root {
+            --dark-purple: #1a0b2e; 
+            --vibrant-orange: #d17a22; 
+            --light-text: #f4f4f4;
+            --button-bg: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--dark-purple) 0%, #2d164d 100%);
+            color: var(--light-text);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center; /* Centraliza o conteúdo verticalmente */
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            margin-bottom: 30px;
+            object-fit: contain;
+            filter: drop-shadow(0 0 15px rgba(209, 122, 34, 0.4));
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: var(--vibrant-orange);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        p {
+            font-size: 16px;
+            margin-bottom: 40px;
+            line-height: 1.5;
+            opacity: 0.9;
+        }
+
+        .link-button {
+            display: block;
+            background-color: var(--vibrant-orange);
+            color: var(--dark-purple);
+            text-decoration: none;
+            padding: 20px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .link-button:hover {
+            transform: scale(1.05);
+            background-color: #ff9d3a;
+            box-shadow: 0 6px 20px rgba(209, 122, 34, 0.5);
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 12px;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="logo.png" alt="Tubinambá Logo" class="profile-img">
+        
+        <h1>E aí, vamos cuidar desse visual?</h1>
+        <p>A Tubinambá está pronta para transformar o seu estilo. Clique no botão abaixo para conversar conosco.</p>
+
+        <a href="https://wa.me/559391480837" class="link-button">
+            💬 Saiba mais via WhatsApp
+        </a>
+    </div>
+
+    <footer>
+        &copy; 2026 Tubinambá Afro Hair & Style
+    </footer>
+
+</body>
+</html>
